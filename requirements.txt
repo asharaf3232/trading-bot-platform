@@ -1,0 +1,10 @@
+customtkinter
+pandas
+pandas-ta
+ccxt
+aiosqlite
+httpx
+websockets
+matplotlib
+mplfinance
+feedparser
